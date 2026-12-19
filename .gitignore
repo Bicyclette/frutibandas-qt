@@ -1,0 +1,19 @@
+# Compilation
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# Qt Creator
+*.user
+*.user.*
+.qtcreator/
+
+# Fichiers temporaires
+*.o
+*.log
+*.swp
+
+# Configuration confidentielle
+.env
